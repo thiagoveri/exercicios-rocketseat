@@ -15,6 +15,8 @@ De repente, ele(a) começou a {verbo} tão rápido que ninguém conseguia acredi
 No final, tudo aconteceu {numero} vezes e virou notícia no mundo todo!
 """
 
+# TESTE
+
 # Mostrando a história final
 print("\nAqui está a sua historinha engraçada:\n")
 print(historia)
